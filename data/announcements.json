@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:22:26",
+  "generated_at": "2026-11-30T03:50:07",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,8 +44,53 @@
       ]
     }
   ],
-  "count": 14,
+  "count": 17,
   "items": [
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "[국립대육성/연구진흥] 신진연구자 연구성과 강화 지원사업 컴퓨터인공지능학부 연구기자재(그래픽카드) 구입  소액수의계약 견적 제출 공고",
+      "org": "전북대학교",
+      "demand_org": "",
+      "notice_no": "R26BK01864007",
+      "notice_date": "2026-11-30 09:10:02",
+      "deadline": "2026-12-04 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864007&bidPbancOrd=000",
+      "budget": "24370500"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업",
+      "org": "조달청",
+      "demand_org": "",
+      "notice_no": "R26BK01843717",
+      "notice_date": "2026-11-30 10:35:40",
+      "deadline": "2026-12-16 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843717&bidPbancOrd=001",
+      "budget": "435330000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "한국인공지능고 기숙사 증축공사 설계공모",
+      "org": "강원특별자치도교육청 강원특별자치도화천교육지원청",
+      "demand_org": "",
+      "notice_no": "R26BK01864440",
+      "notice_date": "2026-11-30 10:40:35",
+      "deadline": "",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864440&bidPbancOrd=000",
+      "budget": "526436000"
+    },
     {
       "source": "기업마당",
       "category": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,제조AI특화,2026,AX,자율형공장,상생형,공정최적화,제조혁신,ICT,스마트공장,AI,중소기업기술정보진흥원,중소벤처기업부,제조업,중견기업,중소기업",
