@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:50:07",
+  "generated_at": "2026-12-01T11:19:14",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,7 +44,7 @@
       ]
     }
   ],
-  "count": 17,
+  "count": 25,
   "items": [
     {
       "source": "나라장터",
@@ -63,33 +63,153 @@
     },
     {
       "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업",
-      "org": "조달청",
+      "title": "인공지능연구소 고성능 그래픽 처리 장치 구매",
+      "org": "한경국립대학교 안성캠퍼스 산학협력단",
       "demand_org": "",
-      "notice_no": "R26BK01843717",
-      "notice_date": "2026-11-30 10:35:40",
-      "deadline": "2026-12-16 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843717&bidPbancOrd=001",
-      "budget": "435330000"
+      "notice_no": "R26BK01865444",
+      "notice_date": "2026-11-30 14:23:29",
+      "deadline": "2026-12-08 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865444&bidPbancOrd=000",
+      "budget": "29410000"
     },
     {
       "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "한국인공지능고 기숙사 증축공사 설계공모",
-      "org": "강원특별자치도교육청 강원특별자치도화천교육지원청",
+      "title": "전공분야 보수교육 AI 서비스 사용권(Claude)",
+      "org": "한국기술교육대학교",
       "demand_org": "",
-      "notice_no": "R26BK01864440",
-      "notice_date": "2026-11-30 10:40:35",
+      "notice_no": "R26BK01866462",
+      "notice_date": "2026-11-30 16:22:07",
+      "deadline": "2026-12-08 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866462&bidPbancOrd=000",
+      "budget": "54450000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "생성형 AI API 이용 크레딧",
+      "org": "한국기술교육대학교",
+      "demand_org": "",
+      "notice_no": "R26BK01866488",
+      "notice_date": "2026-11-30 16:26:49",
+      "deadline": "2026-12-08 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866488&bidPbancOrd=000",
+      "budget": "95000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "smart-factory"
+      ],
+      "title": "AAS 기반 제조데이터·디지털트윈 통합서버 구축 장비 구매",
+      "org": "(사)캠틱종합기술원",
+      "demand_org": "",
+      "notice_no": "R26BK01866350",
+      "notice_date": "2026-11-30 16:27:50",
+      "deadline": "2026-12-08 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866350&bidPbancOrd=000",
+      "budget": "1200000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "자율실험실 화학촉매 합성 실험 데이터 분석 및 연구지원 AI 에이전트 개발용 연구장비 구매",
+      "org": "국가과학기술연구회",
+      "demand_org": "",
+      "notice_no": "R26BK01867185",
+      "notice_date": "2026-11-30 18:35:36",
+      "deadline": "2026-12-04 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867185&bidPbancOrd=000",
+      "budget": "21406000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "과학기술 연구데이터 AI-ready화 및 연구지원 AI 에이전트 개발을 위한 연구장비 구매",
+      "org": "국가과학기술연구회",
+      "demand_org": "",
+      "notice_no": "R26BK01867203",
+      "notice_date": "2026-11-30 18:43:52",
+      "deadline": "2026-12-04 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867203&bidPbancOrd=000",
+      "budget": "19822000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "수산물 산지가공시설사업 인공지능 고감도 센서 X-RAY 이물질 검출기",
+      "org": "(주)세양물산",
+      "demand_org": "",
+      "notice_no": "R26BK01866989",
+      "notice_date": "2026-11-30 18:50:46",
+      "deadline": "2026-12-08 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866989&bidPbancOrd=000",
+      "budget": "128853000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "자율실험실 화학촉매 합성 실험 데이터 분석 및 연구지원 AI 에이전트 개발용 연구장비 구매",
+      "org": "국가과학기술연구회",
+      "demand_org": "",
+      "notice_no": "R26BK01867237",
+      "notice_date": "2026-11-30 18:52:26",
+      "deadline": "2026-12-04 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867237&bidPbancOrd=000",
+      "budget": "21406000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
+      "org": "조달청 제주지방조달청",
+      "demand_org": "",
+      "notice_no": "R26BK01868486",
+      "notice_date": "2026-12-01 16:50:13",
+      "deadline": "2026-12-15 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868486&bidPbancOrd=000",
+      "budget": "200547420"
+    },
+    {
+      "source": "기업마당",
+      "category": "수출,내수,경남,응급장비,재활의학,방사선관련기기,검사용기기,임상용기기,KIMES 2027,2026,진단용기기,물리치료,병원설비,국제의료기기,전시부스,의생명,한국과학기술연구원,치과,장치비,서울바이오허브,의료,김해시,김해의생명산업진흥원,경상남도,전시회,바이오,의료기기",
+      "scenario_ids": [
+        "smart-factory"
+      ],
+      "title": "[경남] 김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고",
+      "org": "경상남도",
+      "demand_org": "김해의생명산업진흥원",
+      "notice_no": "PBLN_000000000128179",
+      "notice_date": "2026-11-30 09:25:33",
       "deadline": "",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864440&bidPbancOrd=000",
-      "budget": "526436000"
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128179",
+      "budget": ""
     },
     {
       "source": "기업마당",
