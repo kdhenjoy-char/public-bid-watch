@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:55:58",
+  "generated_at": "2026-12-03T21:54:46",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -46,51 +46,6 @@
   ],
   "count": 27,
   "items": [
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "과학기술 연구데이터 AI-ready화 및 연구지원 AI 에이전트 개발을 위한 연구장비 구매",
-      "org": "국가과학기술연구회",
-      "demand_org": "",
-      "notice_no": "R26BK01867203",
-      "notice_date": "2026-12-01 09:02:45",
-      "deadline": "2026-12-04 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867203&bidPbancOrd=001",
-      "budget": "19822000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "자율실험실 화학촉매 합성 실험 데이터 분석 및 연구지원 AI 에이전트 개발용 연구장비 구매",
-      "org": "국가과학기술연구회",
-      "demand_org": "",
-      "notice_no": "R26BK01867237",
-      "notice_date": "2026-12-01 09:03:41",
-      "deadline": "2026-12-04 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867237&bidPbancOrd=001",
-      "budget": "21406000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
-      "org": "조달청 제주지방조달청",
-      "demand_org": "",
-      "notice_no": "R26BK01868486",
-      "notice_date": "2026-12-01 16:50:13",
-      "deadline": "2026-12-15 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868486&bidPbancOrd=000",
-      "budget": "200547420"
-    },
     {
       "source": "나라장터",
       "category": "물품",
@@ -153,18 +108,33 @@
     },
     {
       "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "[인공지능부트캠프사업단] AI 해외교육 프로그램 용역(2차)",
-      "org": "대구가톨릭대학교 산학협력단",
+      "title": "한양대학교ERICA 온프레미스 LLM 연구개발용 고성능 연산장비 구성품 구매",
+      "org": "한양대학교 에리카산학협력단",
       "demand_org": "",
-      "notice_no": "R26BK01867740",
-      "notice_date": "2026-12-01 08:48:09",
+      "notice_no": "R26BK01876470",
+      "notice_date": "2026-12-03 11:58:50",
+      "deadline": "2026-12-10 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876470&bidPbancOrd=000",
+      "budget": "42300000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "전남대학교병원 인공지능 학습용 워크스테이션 구입",
+      "org": "전남대학교병원",
+      "demand_org": "",
+      "notice_no": "R26BK01878227",
+      "notice_date": "2026-12-03 17:48:04",
       "deadline": "",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867740&bidPbancOrd=000",
-      "budget": "70810000"
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878227&bidPbancOrd=000",
+      "budget": "28351400"
     },
     {
       "source": "나라장터",
@@ -225,6 +195,36 @@
       "deadline": "2026-12-15 10:00:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851491&bidPbancOrd=000",
       "budget": "200824265"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "[울산대학교 앵커사업단] 교수자 생성형 AI 실무활용 기초-심화과정 교육 프로그램",
+      "org": "울산대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01875548",
+      "notice_date": "2026-12-03 09:47:51",
+      "deadline": "2026-12-14 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875548&bidPbancOrd=000",
+      "budget": "28500000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "전남광주 지역 데이터 생성형 AI 문제해결 챌린지 프로그램 운영",
+      "org": "광주과학기술원",
+      "demand_org": "",
+      "notice_no": "R26BK01878388",
+      "notice_date": "2026-12-03 18:30:04",
+      "deadline": "",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878388&bidPbancOrd=000",
+      "budget": "43000000"
     },
     {
       "source": "나라장터",
