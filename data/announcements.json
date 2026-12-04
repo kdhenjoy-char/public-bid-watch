@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:54:46",
+  "generated_at": "2026-12-04T11:21:40",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,68 +44,8 @@
       ]
     }
   ],
-  "count": 27,
+  "count": 24,
   "items": [
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "smart-factory"
-      ],
-      "title": "제주삼다수 스마트팩토리 건립공사 관급자재(화물용 승강기) 제작·설치",
-      "org": "제주특별자치도개발공사",
-      "demand_org": "",
-      "notice_no": "R26BK01871639",
-      "notice_date": "2026-12-02 08:31:58",
-      "deadline": "2026-12-10 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871639&bidPbancOrd=000",
-      "budget": "243000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "과학기술정보통신부 국민인공지능서비스혁신추진단 온프레미스 개발환경 구축을 위한 물품 구매",
-      "org": "조달청",
-      "demand_org": "",
-      "notice_no": "R26BK01852140",
-      "notice_date": "2026-12-02 15:03:39",
-      "deadline": "2026-12-04 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852140&bidPbancOrd=001",
-      "budget": "1320000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "첨단분야 혁신융합대학사업 관련 인공지능학과 물품(GPU)",
-      "org": "제주한라대학교산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01873657",
-      "notice_date": "2026-12-02 15:17:46",
-      "deadline": "",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873657&bidPbancOrd=000",
-      "budget": "160000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "GPU 기반 고성능 인공지능 연구용 워크스테이션 구매",
-      "org": "중앙대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01874622",
-      "notice_date": "2026-12-02 17:40:20",
-      "deadline": "2026-12-08 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874622&bidPbancOrd=000",
-      "budget": "48716800"
-    },
     {
       "source": "나라장터",
       "category": "물품",
@@ -138,63 +78,33 @@
     },
     {
       "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "smart-factory"
-      ],
-      "title": "2026학년도 스마트팩토리 기술사관육성사업단 해외연수 프로그램 위탁운영",
-      "org": "영남이공대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01872577",
-      "notice_date": "2026-12-02 11:22:33",
-      "deadline": "2026-12-15 12:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872577&bidPbancOrd=000",
-      "budget": "42000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "[정보화/중앙/헬스케어인공지능연구과] 2027년 임상연구관리시스템 유지관리 및 운영 지원",
-      "org": "조달청 충북지방조달청",
+      "title": "ScienceON AI 서비스 활성화 이벤트 모바일 쿠폰 구매",
+      "org": "한국과학기술정보연구원",
       "demand_org": "",
-      "notice_no": "R26BK01872479",
-      "notice_date": "2026-12-02 13:48:32",
-      "deadline": "2026-12-04 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872479&bidPbancOrd=000",
-      "budget": "237305600"
+      "notice_no": "R26BK01879010",
+      "notice_date": "2026-12-04 08:23:05",
+      "deadline": "2026-12-07 14:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879010&bidPbancOrd=000",
+      "budget": "1517424"
     },
     {
       "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "[혁신]도서관 정보시스템 고도화 및 모바일·AI 서비스 구축 업체 선정",
-      "org": "한양여자대학교",
+      "title": "인공지능 기반 지능형 자율 군집위성 개발 사업 기자재 구매(광학식 모션캡쳐 장비)",
+      "org": "경상국립대학교",
       "demand_org": "",
-      "notice_no": "R26BK01872433",
-      "notice_date": "2026-12-02 13:58:30",
-      "deadline": "2026-12-04 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872433&bidPbancOrd=000",
-      "budget": "101000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2026년 공공 AI 서비스 성과관리 용역",
-      "org": "조달청 대구지방조달청",
-      "demand_org": "",
-      "notice_no": "R26BK01851491",
-      "notice_date": "2026-12-02 18:25:21",
-      "deadline": "2026-12-15 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851491&bidPbancOrd=000",
-      "budget": "200824265"
+      "notice_no": "R26BK01872185",
+      "notice_date": "2026-12-04 16:13:28",
+      "deadline": "2026-12-10 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872185&bidPbancOrd=000",
+      "budget": "29678000"
     },
     {
       "source": "나라장터",
@@ -228,18 +138,63 @@
     },
     {
       "source": "나라장터",
-      "category": "공사",
+      "category": "용역",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "[긴급] 서울인공지능고 급식실 환기시설개선공사(장기계속)",
-      "org": "서울특별시교육청 서울특별시강동송파교육지원청",
+      "title": "2026년 재학생맞춤형 고용서비스「CARE-Y 청년잇다 ·Career DNA 」 AI 에이전트 플랫폼 구축 용역",
+      "org": "국립창원대학교",
       "demand_org": "",
-      "notice_no": "R26BK01871340",
-      "notice_date": "2026-12-02 14:08:21",
+      "notice_no": "R26BK01859801",
+      "notice_date": "2026-12-04 11:46:26",
       "deadline": "2026-12-08 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871340&bidPbancOrd=000",
-      "budget": ""
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859801&bidPbancOrd=001",
+      "budget": "50000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "전문대학 혁신지원사업 충청대학교 AI챗봇 구축",
+      "org": "충청대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01880559",
+      "notice_date": "2026-12-04 15:27:54",
+      "deadline": "2026-12-16 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880559&bidPbancOrd=000",
+      "budget": "55000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "smart-factory"
+      ],
+      "title": "레미콘 D-MES 구축 및 AX 품질정보 Platform 개발",
+      "org": "한국표준협회",
+      "demand_org": "",
+      "notice_no": "R26BK01881421",
+      "notice_date": "2026-12-04 17:26:06",
+      "deadline": "",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881421&bidPbancOrd=000",
+      "budget": "300000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "smart-factory"
+      ],
+      "title": "연암공과대학교 2026학년도 대학 특성화 분야(항공/스마트팩토리) VR콘텐츠 도입 용역",
+      "org": "연암공과대학교산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01881511",
+      "notice_date": "2026-12-04 17:51:47",
+      "deadline": "2026-12-15 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881511&bidPbancOrd=000",
+      "budget": "182370000"
     },
     {
       "source": "나라장터",
@@ -247,13 +202,13 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "[앵커 인공지능융합혁신센터] 하이테크센터 121,226호 강의실 환경 공사(건축)",
-      "org": "인하대학교 산학협력단",
+      "title": "[긴급] 서울인공지능고 급식실 환기 및 수배전개선 전기공사",
+      "org": "서울특별시교육청 서울특별시강동송파교육지원청",
       "demand_org": "",
-      "notice_no": "R26BK01874491",
-      "notice_date": "2026-12-02 17:24:31",
-      "deadline": "2026-12-18 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874491&bidPbancOrd=000",
+      "notice_no": "R26BK01881158",
+      "notice_date": "2026-12-04 16:56:10",
+      "deadline": "2026-12-10 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881158&bidPbancOrd=000",
       "budget": ""
     },
     {
