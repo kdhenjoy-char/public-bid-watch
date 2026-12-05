@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:21:40",
+  "generated_at": "2026-12-05T03:57:35",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,38 +44,8 @@
       ]
     }
   ],
-  "count": 24,
+  "count": 20,
   "items": [
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "한양대학교ERICA 온프레미스 LLM 연구개발용 고성능 연산장비 구성품 구매",
-      "org": "한양대학교 에리카산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01876470",
-      "notice_date": "2026-12-03 11:58:50",
-      "deadline": "2026-12-10 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876470&bidPbancOrd=000",
-      "budget": "42300000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "전남대학교병원 인공지능 학습용 워크스테이션 구입",
-      "org": "전남대학교병원",
-      "demand_org": "",
-      "notice_no": "R26BK01878227",
-      "notice_date": "2026-12-03 17:48:04",
-      "deadline": "",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878227&bidPbancOrd=000",
-      "budget": "28351400"
-    },
     {
       "source": "나라장터",
       "category": "물품",
@@ -105,36 +75,6 @@
       "deadline": "2026-12-10 10:00:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872185&bidPbancOrd=000",
       "budget": "29678000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "[울산대학교 앵커사업단] 교수자 생성형 AI 실무활용 기초-심화과정 교육 프로그램",
-      "org": "울산대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01875548",
-      "notice_date": "2026-12-03 09:47:51",
-      "deadline": "2026-12-14 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875548&bidPbancOrd=000",
-      "budget": "28500000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "전남광주 지역 데이터 생성형 AI 문제해결 챌린지 프로그램 운영",
-      "org": "광주과학기술원",
-      "demand_org": "",
-      "notice_no": "R26BK01878388",
-      "notice_date": "2026-12-03 18:30:04",
-      "deadline": "",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878388&bidPbancOrd=000",
-      "budget": "43000000"
     },
     {
       "source": "나라장터",
