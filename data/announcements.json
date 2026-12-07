@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:35:32",
+  "generated_at": "2026-12-07T03:52:11",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,8 +44,53 @@
       ]
     }
   ],
-  "count": 13,
+  "count": 16,
   "items": [
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "ScienceON AI 서비스 활성화 이벤트 모바일 쿠폰 구매",
+      "org": "한국과학기술정보연구원",
+      "demand_org": "",
+      "notice_no": "R26BK01882851",
+      "notice_date": "2026-12-07 11:34:18",
+      "deadline": "2026-12-08 14:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882851&bidPbancOrd=000",
+      "budget": "1517424"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "ScienceON AI 서비스 활성화 이벤트 모바일 쿠폰 구매",
+      "org": "한국과학기술정보연구원",
+      "demand_org": "",
+      "notice_no": "R26BK01879010",
+      "notice_date": "2026-12-07 11:41:53",
+      "deadline": "2026-12-07 14:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879010&bidPbancOrd=001",
+      "budget": "1517424"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+      "org": "영남이공대학교",
+      "demand_org": "",
+      "notice_no": "R26BK01883087",
+      "notice_date": "2026-12-07 10:10:39",
+      "deadline": "2027-01-18 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883087&bidPbancOrd=000",
+      "budget": "726000000"
+    },
     {
       "source": "기업마당",
       "category": "수출,내수,경남,응급장비,재활의학,방사선관련기기,검사용기기,임상용기기,KIMES 2027,2026,진단용기기,물리치료,병원설비,국제의료기기,전시부스,의생명,한국과학기술연구원,치과,장치비,서울바이오허브,의료,김해시,김해의생명산업진흥원,경상남도,전시회,바이오,의료기기",
