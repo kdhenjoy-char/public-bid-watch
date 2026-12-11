@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:56:39",
+  "generated_at": "2026-12-11T11:51:50",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,8 +44,113 @@
       ]
     }
   ],
-  "count": 18,
+  "count": 26,
   "items": [
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "경북대학교 바이오융합연구원 기자재(인공지능 연구용 GPU 서버)",
+      "org": "경북대학교",
+      "demand_org": "",
+      "notice_no": "R26BK01897432",
+      "notice_date": "2026-12-11 10:29:39",
+      "deadline": "2026-12-18 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897432&bidPbancOrd=000",
+      "budget": "85250000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "전남대학교병원 인공지능 학습용 워크스테이션 구입",
+      "org": "전남대학교병원",
+      "demand_org": "",
+      "notice_no": "R26BK01899475",
+      "notice_date": "2026-12-11 17:20:04",
+      "deadline": "",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899475&bidPbancOrd=000",
+      "budget": "28351400"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "AX 비교과 데이터 기반 생성형 AI 서비스 실무 프로젝트 및 해외 산업체 연계 프로그램 운영 용역",
+      "org": "홍익대학교세종캠퍼스산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01896303",
+      "notice_date": "2026-12-10 17:28:35",
+      "deadline": "2026-12-21 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896303&bidPbancOrd=000",
+      "budget": "63000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "전문대학 혁신지원사업 충청대학교 AI챗봇 구축",
+      "org": "충청대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01880559",
+      "notice_date": "2026-12-10 17:44:53",
+      "deadline": "2026-12-16 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880559&bidPbancOrd=002",
+      "budget": "55000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "소상공인 AI 서비스 구축 용역(2차)",
+      "org": "조달청",
+      "demand_org": "",
+      "notice_no": "R26BK01898616",
+      "notice_date": "2026-12-11 16:16:26",
+      "deadline": "2027-01-12 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898616&bidPbancOrd=000",
+      "budget": "1625522710"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "앵커사업 Local LLM 기반 구축 및 활용",
+      "org": "조선대학교",
+      "demand_org": "",
+      "notice_no": "R26BK01899254",
+      "notice_date": "2026-12-11 16:31:09",
+      "deadline": "",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899254&bidPbancOrd=000",
+      "budget": "150000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "인공지능혁신융합대학사업단 산학연 협력 교류 컨퍼런스 대행",
+      "org": "서울특별시 서울시립대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01899343",
+      "notice_date": "2026-12-11 16:49:20",
+      "deadline": "2026-12-11 18:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899343&bidPbancOrd=000",
+      "budget": "21180000"
+    },
     {
       "source": "나라장터",
       "category": "공사",
@@ -74,6 +179,21 @@
       "notice_date": "2026-12-10 18:49:21",
       "deadline": "2026-12-17 15:00:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896689&bidPbancOrd=000",
+      "budget": ""
+    },
+    {
+      "source": "나라장터",
+      "category": "공사",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2026년 광운인공지능고등학교 급식실 환기시설개선 기계설비 공사 전자입찰 공고",
+      "org": "서울특별시교육청 광운인공지능고등학교",
+      "demand_org": "",
+      "notice_no": "R26BK01897509",
+      "notice_date": "2026-12-11 10:40:12",
+      "deadline": "2026-12-21 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897509&bidPbancOrd=000",
       "budget": ""
     },
     {
