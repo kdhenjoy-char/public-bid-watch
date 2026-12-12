@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:51:50",
+  "generated_at": "2026-12-12T12:01:36",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,7 +44,7 @@
       ]
     }
   ],
-  "count": 26,
+  "count": 22,
   "items": [
     {
       "source": "나라장터",
@@ -75,36 +75,6 @@
       "deadline": "",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899475&bidPbancOrd=000",
       "budget": "28351400"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "AX 비교과 데이터 기반 생성형 AI 서비스 실무 프로젝트 및 해외 산업체 연계 프로그램 운영 용역",
-      "org": "홍익대학교세종캠퍼스산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01896303",
-      "notice_date": "2026-12-10 17:28:35",
-      "deadline": "2026-12-21 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896303&bidPbancOrd=000",
-      "budget": "63000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "전문대학 혁신지원사업 충청대학교 AI챗봇 구축",
-      "org": "충청대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01880559",
-      "notice_date": "2026-12-10 17:44:53",
-      "deadline": "2026-12-16 12:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880559&bidPbancOrd=002",
-      "budget": "55000000"
     },
     {
       "source": "나라장터",
@@ -150,36 +120,6 @@
       "deadline": "2026-12-11 18:00:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899343&bidPbancOrd=000",
       "budget": "21180000"
-    },
-    {
-      "source": "나라장터",
-      "category": "공사",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "GAST-인공지능대학 EON-AI관 강의실 등 환경개선 공사(건축)",
-      "org": "국립창원대학교",
-      "demand_org": "",
-      "notice_no": "R26BK01896336",
-      "notice_date": "2026-12-10 18:21:32",
-      "deadline": "2026-12-17 15:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896336&bidPbancOrd=000",
-      "budget": ""
-    },
-    {
-      "source": "나라장터",
-      "category": "공사",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "GAST-인공지능대학 EON-AI관 강의실 등 환경개선 공사(전기)",
-      "org": "국립창원대학교",
-      "demand_org": "",
-      "notice_no": "R26BK01896689",
-      "notice_date": "2026-12-10 18:49:21",
-      "deadline": "2026-12-17 15:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896689&bidPbancOrd=000",
-      "budget": ""
     },
     {
       "source": "나라장터",
