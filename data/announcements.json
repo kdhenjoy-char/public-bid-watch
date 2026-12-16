@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:19:26",
+  "generated_at": "2026-12-16T10:01:48",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -52,66 +52,6 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "경북대학교 바이오융합연구원 기자재(인공지능 연구용 GPU 서버)",
-      "org": "경북대학교",
-      "demand_org": "",
-      "notice_no": "R26BK01897432",
-      "notice_date": "2026-12-14 09:23:19",
-      "deadline": "2026-12-18 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897432&bidPbancOrd=001",
-      "budget": "85250000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "AI·LLM 개발 및 실습용 고성능 노트북",
-      "org": "한국기술교육대학교산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01901678",
-      "notice_date": "2026-12-14 13:11:48",
-      "deadline": "2026-12-21 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901678&bidPbancOrd=000",
-      "budget": "190000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "AI·LLM 개발 및 실습용 고성능 노트북",
-      "org": "한국기술교육대학교산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01901791",
-      "notice_date": "2026-12-14 13:23:18",
-      "deadline": "2026-12-21 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901791&bidPbancOrd=000",
-      "budget": "190000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "수지구 교통사고 방지시설물 설치사업(인공지능 기반 보행자안전시스템)",
-      "org": "조달청 인천지방조달청",
-      "demand_org": "",
-      "notice_no": "R26BK01903040",
-      "notice_date": "2026-12-14 18:24:57",
-      "deadline": "2026-12-17 16:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903040&bidPbancOrd=000",
-      "budget": "145807440"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
       "title": "[재공고]대구가톨릭대학교 인공지능부트캠프사업단 데스크탑 구입 업체 선정",
       "org": "대구가톨릭대학교",
       "demand_org": "",
@@ -123,48 +63,78 @@
     },
     {
       "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
-        "gen-ai"
+        "marine-robot"
       ],
-      "title": "2026학년도 전북인공지능고등학교 야구부 동계 해외전지훈련 위탁 용역",
-      "org": "전북특별자치도교육청 전북인공지능고등학교",
+      "title": "차세대 쇄빙연구선 원격조정 무인잠수정 구매",
+      "org": "조달청 인천지방조달청",
       "demand_org": "",
-      "notice_no": "R26BK01900732",
-      "notice_date": "2026-12-14 09:29:49",
-      "deadline": "2026-12-28 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900732&bidPbancOrd=000",
-      "budget": "137655000"
+      "notice_no": "R26BK01904142",
+      "notice_date": "2026-12-16 08:53:34",
+      "deadline": "2026-12-31 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904142&bidPbancOrd=000",
+      "budget": "2624231280"
     },
     {
       "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2027년 AI.IoT기반 어르신건강관리 AI스피커 인공지능 돌봄서비스 용역",
-      "org": "경기도 평택시",
-      "demand_org": "",
-      "notice_no": "R26BK01901213",
-      "notice_date": "2026-12-14 10:46:03",
-      "deadline": "2026-12-15 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901213&bidPbancOrd=000",
-      "budget": "32130000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "smart-factory"
       ],
-      "title": "2027~28년 스마트공장 사업관리시스템 위탁운영 및 기능개선",
-      "org": "조달청",
+      "title": "2026학년도 스마트공장운영실습장비 구매",
+      "org": "서울특별시교육청 경기기계공업고등학교",
       "demand_org": "",
-      "notice_no": "R26BK01900985",
-      "notice_date": "2026-12-14 13:30:44",
-      "deadline": "2026-12-29 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900985&bidPbancOrd=000",
-      "budget": "3821350000"
+      "notice_no": "R26BK01905610",
+      "notice_date": "2026-12-16 09:57:52",
+      "deadline": "2027-01-06 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905610&bidPbancOrd=000",
+      "budget": "289000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2026학년도 광운인공지능고등학교 AI로봇과 실험실습 기자재(3D프린터) 구입 소액수의 견적공고",
+      "org": "서울특별시교육청 광운인공지능고등학교",
+      "demand_org": "",
+      "notice_no": "R26BK01908357",
+      "notice_date": "2026-12-16 13:35:59",
+      "deadline": "2026-12-22 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908357&bidPbancOrd=000",
+      "budget": "31680000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "DSU-AX 플랫폼 및 AI 챗봇 구축을 위한 하드웨어 구매",
+      "org": "동서대학교",
+      "demand_org": "",
+      "notice_no": "R26BK01909123",
+      "notice_date": "2026-12-16 15:32:29",
+      "deadline": "2026-12-23 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909123&bidPbancOrd=000",
+      "budget": "191950000"
+    },
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "앵커사업 소프트웨어 통합 AI 서비스 운영 장비 구입",
+      "org": "백석문화대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01909212",
+      "notice_date": "2026-12-16 15:53:28",
+      "deadline": "",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909212&bidPbancOrd=000",
+      "budget": "420000000"
     },
     {
       "source": "나라장터",
@@ -225,6 +195,36 @@
       "deadline": "2026-12-21 10:00:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904114&bidPbancOrd=000",
       "budget": "77256000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "생성형 AI 서비스 제공 사업",
+      "org": "조달청 부산지방조달청",
+      "demand_org": "",
+      "notice_no": "R26BK01899999",
+      "notice_date": "2026-12-16 14:41:53",
+      "deadline": "2027-01-12 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899999&bidPbancOrd=000",
+      "budget": "498568200"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "의료기기 분야 인공지능 전환 정보화전략계획(ISP) 수립",
+      "org": "조달청",
+      "demand_org": "",
+      "notice_no": "R26BK01909111",
+      "notice_date": "2026-12-16 15:45:10",
+      "deadline": "2027-01-12 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909111&bidPbancOrd=000",
+      "budget": "581695200"
     },
     {
       "source": "나라장터",
