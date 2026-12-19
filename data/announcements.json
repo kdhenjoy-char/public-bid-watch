@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:51:32",
+  "generated_at": "2026-12-19T01:46:33",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,52 +44,22 @@
       ]
     }
   ],
-  "count": 21,
+  "count": 18,
   "items": [
     {
       "source": "나라장터",
-      "category": "물품",
+      "category": "용역",
       "scenario_ids": [
         "smart-factory"
       ],
-      "title": "AI를 활용한 디지털트윈 구현용 3D 모델링 에셋 데이터 제작 및 구축 실습 장비 구입",
-      "org": "동서대학교산학협력단",
+      "title": "2027년 댐-하천 디지털트윈 물관리플랫폼 유지보수",
+      "org": "조달청 서울지방조달청",
       "demand_org": "",
-      "notice_no": "R26BK01910599",
-      "notice_date": "2026-12-17 09:43:40",
-      "deadline": "2026-12-28 12:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910599&bidPbancOrd=000",
-      "budget": "399900000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2026학년도 광운인공지능고등학교 AI로봇과 실험실습 기자재(데스크톱) 구입 소액수의 견적공고",
-      "org": "서울특별시교육청 광운인공지능고등학교",
-      "demand_org": "",
-      "notice_no": "R26BK01911232",
-      "notice_date": "2026-12-17 12:55:19",
-      "deadline": "2026-12-23 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911232&bidPbancOrd=000",
-      "budget": "87080000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2026학년도 광운인공지능고등학교 AI로봇과 실험실습기자재(노트북) 구입 소액수의 견적공고",
-      "org": "서울특별시교육청 광운인공지능고등학교",
-      "demand_org": "",
-      "notice_no": "R26BK01907936",
-      "notice_date": "2026-12-17 12:56:27",
-      "deadline": "2026-12-23 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01907936&bidPbancOrd=000",
-      "budget": "46060000"
+      "notice_no": "R26BK01913724",
+      "notice_date": "2026-12-18 13:46:27",
+      "deadline": "2026-12-22 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913724&bidPbancOrd=000",
+      "budget": "2812530800"
     },
     {
       "source": "나라장터",
@@ -97,14 +67,14 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "2027년 AI.IoT기반 어르신건강관리 AI스피커 인공지능 돌봄서비스 용역",
-      "org": "경기도 평택시",
+      "title": "[앵커사업] 의료 인공지능 연구를 위한 출처 기반 합성 전자의무기록 데이터 구축 용역",
+      "org": "연세대학교 미래캠퍼스",
       "demand_org": "",
-      "notice_no": "R26BK01910856",
-      "notice_date": "2026-12-17 10:21:28",
-      "deadline": "2026-12-18 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910856&bidPbancOrd=000",
-      "budget": "26520000"
+      "notice_no": "R26BK01915079",
+      "notice_date": "2026-12-18 17:15:58",
+      "deadline": "2026-12-21 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915079&bidPbancOrd=000",
+      "budget": "12000000"
     },
     {
       "source": "나라장터",
@@ -112,14 +82,14 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "2027년 국내외 인공지능 산업 동향 조사 용역",
-      "org": "정보통신산업진흥원 부설 소프트웨어정책연구소",
+      "title": "2027년 행정업무지원 AI(인공지능) 시스템 유지관리 용역",
+      "org": "강원특별자치도 정선군",
       "demand_org": "",
-      "notice_no": "R26BK01910788",
-      "notice_date": "2026-12-17 14:23:59",
-      "deadline": "2026-12-30 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910788&bidPbancOrd=000",
-      "budget": "88000000"
+      "notice_no": "R26BK01915147",
+      "notice_date": "2026-12-18 17:30:07",
+      "deadline": "2026-12-24 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915147&bidPbancOrd=000",
+      "budget": "33300000"
     },
     {
       "source": "기업마당",
@@ -134,21 +104,6 @@
       "notice_date": "2026-12-17 10:48:11",
       "deadline": "",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128444",
-      "budget": ""
-    },
-    {
-      "source": "기업마당",
-      "category": "경영,전남광주,기초단계스마트공장,전남광주통합특별시,2026,시스템구축,스마트공장구축,기초,구축,HACCP,GMP,식품,제조기업,바이오,전남테크노파크,스마트공장,제조업,중견기업,중소기업",
-      "scenario_ids": [
-        "smart-factory"
-      ],
-      "title": "[전남광주] 2026년 3차 지역특화형 스마트공장(식품ㆍ바이오) 구축지원사업(기초) 공고",
-      "org": "전남광주통합특별시",
-      "demand_org": "전남테크노파크",
-      "notice_no": "PBLN_000000000128310",
-      "notice_date": "2026-12-09 09:55:02",
-      "deadline": "",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128310",
       "budget": ""
     },
     {
