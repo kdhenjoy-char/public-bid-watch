@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:37:07",
+  "generated_at": "2026-12-23T02:59:41",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,6 +44,142 @@
       ]
     }
   ],
-  "count": 0,
-  "items": []
+  "count": 9,
+  "items": [
+    {
+      "source": "나라장터",
+      "category": "물품",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "인공지능 학습용 고성능 GPU 서버 구매",
+      "org": "주식회사 인이지(Ineeji)",
+      "demand_org": "",
+      "notice_no": "R26BK01918674",
+      "notice_date": "2026-12-22 19:36:34",
+      "deadline": "2026-12-30 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918674&bidPbancOrd=000",
+      "budget": "760320000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2027년 서울로봇인공지능과학관 정보통신설비 연간 유지관리 및 성능점검 용역",
+      "org": "서울특별시 서울시립과학관",
+      "demand_org": "",
+      "notice_no": "R26BK01918598",
+      "notice_date": "2026-12-22 08:31:49",
+      "deadline": "2026-12-22 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918598&bidPbancOrd=000",
+      "budget": "4309091"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2027년 서울로봇인공지능과학관 엘리베이터 유지관리 용역",
+      "org": "서울특별시 서울시립과학관",
+      "demand_org": "",
+      "notice_no": "R26BK01918619",
+      "notice_date": "2026-12-22 08:43:39",
+      "deadline": "2026-12-22 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918619&bidPbancOrd=000",
+      "budget": "4715000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2027년 서울로봇인공지능과학관 소독용역 ",
+      "org": "서울특별시 서울시립과학관",
+      "demand_org": "",
+      "notice_no": "R26BK01918680",
+      "notice_date": "2026-12-22 09:07:34",
+      "deadline": "2026-12-22 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918680&bidPbancOrd=000",
+      "budget": "6000000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2027년 서울로봇인공지능과학관 에스컬레이터 유지관리 용역)",
+      "org": "서울특별시 서울시립과학관",
+      "demand_org": "",
+      "notice_no": "R26BK01918647",
+      "notice_date": "2026-12-22 09:09:50",
+      "deadline": "2026-12-22 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918647&bidPbancOrd=000",
+      "budget": "4410000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2027년 서울로봇인공지능과학관 소방안전관리 업무대행 용역 ",
+      "org": "서울특별시 서울시립과학관",
+      "demand_org": "",
+      "notice_no": "R26BK01918847",
+      "notice_date": "2026-12-22 09:58:37",
+      "deadline": "2026-12-23 14:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918847&bidPbancOrd=000",
+      "budget": "3300000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "(연구용역) 생성형 인공지능 기반 반려동물 의료기기의 인허가 규정 개정(안) 및 가이드라인 마련 (R&D)",
+      "org": "농림축산식품부 농림축산검역본부",
+      "demand_org": "",
+      "notice_no": "R26BK01920665",
+      "notice_date": "2026-12-22 18:42:54",
+      "deadline": "2027-01-05 15:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920665&bidPbancOrd=000",
+      "budget": "79144000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "UN INSARAG 2027년 팀리더 회의 행사 위탁용역",
+      "org": "소방청",
+      "demand_org": "",
+      "notice_no": "R26BK01920800",
+      "notice_date": "2026-12-22 20:19:55",
+      "deadline": "2027-01-05 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920800&bidPbancOrd=000",
+      "budget": "135800000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "2027년 인공지능 기반 통합위험선별 모델 개발",
+      "org": "조달청",
+      "demand_org": "",
+      "notice_no": "R26BK01915529",
+      "notice_date": "2026-12-23 09:10:29",
+      "deadline": "2027-01-22 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915529&bidPbancOrd=000",
+      "budget": "1687868160"
+    }
+  ]
 }
