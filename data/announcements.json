@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:58:38",
+  "generated_at": "2026-12-25T02:50:11",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,7 +44,7 @@
       ]
     }
   ],
-  "count": 18,
+  "count": 21,
   "items": [
     {
       "source": "나라장터",
@@ -52,14 +52,29 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
-      "org": "조달청 제주지방조달청",
+      "title": "생성형 AI 업무 협업툴 구입",
+      "org": "경기도 구리시",
       "demand_org": "",
-      "notice_no": "R26BK01922690",
-      "notice_date": "2026-12-23 17:30:10",
-      "deadline": "2026-12-29 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922690&bidPbancOrd=000",
-      "budget": "200547420"
+      "notice_no": "R26BK01923273",
+      "notice_date": "2026-12-24 14:01:52",
+      "deadline": "2026-12-28 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923273&bidPbancOrd=000",
+      "budget": "44998800"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "smart-factory"
+      ],
+      "title": "도시침수 대응을 위한 시공간 강우 예측 정보의 디지털트윈 연계",
+      "org": "서울특별시 서울시립대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01923851",
+      "notice_date": "2026-12-24 13:24:59",
+      "deadline": "2026-12-24 15:30:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923851&bidPbancOrd=000",
+      "budget": "11550000"
     },
     {
       "source": "나라장터",
@@ -67,14 +82,14 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "2027년 인공지능 기반 통합위험선별 모델 개발",
-      "org": "조달청",
+      "title": "동국대학교 반도체 현장 특화 SLLM 개발 용역",
+      "org": "동국대학교 산학협력단",
       "demand_org": "",
-      "notice_no": "R26BK01915529",
-      "notice_date": "2026-12-23 09:10:29",
-      "deadline": "2027-01-22 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915529&bidPbancOrd=000",
-      "budget": "1687868160"
+      "notice_no": "R26BK01922193",
+      "notice_date": "2026-12-24 14:02:22",
+      "deadline": "2027-01-05 11:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922193&bidPbancOrd=000",
+      "budget": "29000000"
     },
     {
       "source": "나라장터",
@@ -82,14 +97,14 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "2027년 인공지능 캔·페트병 회수 로봇 임차 및 시설관리 용역",
-      "org": "강원특별자치도 삼척시",
+      "title": "2027년 인공지능돌보미 지원사업 통합관제 인공지능스피커 임차용역(연간단가)",
+      "org": "서울특별시 서대문구",
       "demand_org": "",
-      "notice_no": "R26BK01922320",
-      "notice_date": "2026-12-23 15:32:38",
-      "deadline": "2026-12-23 17:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922320&bidPbancOrd=000",
-      "budget": "132967920"
+      "notice_no": "R26BK01924356",
+      "notice_date": "2026-12-24 17:25:00",
+      "deadline": "2026-12-30 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924356&bidPbancOrd=000",
+      "budget": "77256000"
     },
     {
       "source": "나라장터",
@@ -97,14 +112,14 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "2027년 인공지능 캔·페트병 회수 로봇 유지관리 용역",
-      "org": "강원특별자치도 삼척시",
+      "title": "2027년 생성형 AI 업무비서 서비스 운영 사업",
+      "org": "충청북도",
       "demand_org": "",
-      "notice_no": "R26BK01922334",
-      "notice_date": "2026-12-23 15:35:16",
-      "deadline": "2026-12-23 17:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922334&bidPbancOrd=000",
-      "budget": "100520040"
+      "notice_no": "R26BK01924654",
+      "notice_date": "2026-12-24 17:46:08",
+      "deadline": "2026-12-28 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924654&bidPbancOrd=000",
+      "budget": "82000000"
     },
     {
       "source": "나라장터",
@@ -112,14 +127,44 @@
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "(재공고)명지대학교 LLM 사용 고도화를 위한 API Gateway 구매",
-      "org": "명지대학교",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "org": "중앙대학교 산학협력단",
       "demand_org": "",
-      "notice_no": "R26BK01922680",
-      "notice_date": "2026-12-23 16:49:51",
+      "notice_no": "R26BK01924839",
+      "notice_date": "2026-12-24 23:56:47",
+      "deadline": "2027-01-04 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=000",
+      "budget": "30205000"
+    },
+    {
+      "source": "나라장터",
+      "category": "용역",
+      "scenario_ids": [
+        "gen-ai"
+      ],
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "org": "중앙대학교 산학협력단",
+      "demand_org": "",
+      "notice_no": "R26BK01924838",
+      "notice_date": "2026-12-25 02:14:00",
+      "deadline": "2027-01-05 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924838&bidPbancOrd=000",
+      "budget": "30205000"
+    },
+    {
+      "source": "기업마당",
+      "category": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,제조AI특화,2026,AX,자율형공장,상생형,공정최적화,제조혁신,ICT,스마트공장,AI,중소기업기술정보진흥원,중소벤처기업부,제조업,중견기업,중소기업",
+      "scenario_ids": [
+        "smart-factory"
+      ],
+      "title": "2027년 스마트공장 구축지원사업 모집 수정 공고",
+      "org": "중소벤처기업부",
+      "demand_org": "중소기업기술정보진흥원",
+      "notice_no": "PBLN_000000000128526",
+      "notice_date": "2026-12-24 10:02:56",
       "deadline": "",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922680&bidPbancOrd=000",
-      "budget": "44000000"
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128526",
+      "budget": ""
     },
     {
       "source": "기업마당",
