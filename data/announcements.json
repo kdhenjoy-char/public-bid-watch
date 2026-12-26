@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:50:11",
+  "generated_at": "2026-12-26T02:41:18",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,83 +44,8 @@
       ]
     }
   ],
-  "count": 21,
+  "count": 16,
   "items": [
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "생성형 AI 업무 협업툴 구입",
-      "org": "경기도 구리시",
-      "demand_org": "",
-      "notice_no": "R26BK01923273",
-      "notice_date": "2026-12-24 14:01:52",
-      "deadline": "2026-12-28 12:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923273&bidPbancOrd=000",
-      "budget": "44998800"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "smart-factory"
-      ],
-      "title": "도시침수 대응을 위한 시공간 강우 예측 정보의 디지털트윈 연계",
-      "org": "서울특별시 서울시립대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01923851",
-      "notice_date": "2026-12-24 13:24:59",
-      "deadline": "2026-12-24 15:30:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923851&bidPbancOrd=000",
-      "budget": "11550000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "동국대학교 반도체 현장 특화 SLLM 개발 용역",
-      "org": "동국대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01922193",
-      "notice_date": "2026-12-24 14:02:22",
-      "deadline": "2027-01-05 11:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922193&bidPbancOrd=000",
-      "budget": "29000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2027년 인공지능돌보미 지원사업 통합관제 인공지능스피커 임차용역(연간단가)",
-      "org": "서울특별시 서대문구",
-      "demand_org": "",
-      "notice_no": "R26BK01924356",
-      "notice_date": "2026-12-24 17:25:00",
-      "deadline": "2026-12-30 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924356&bidPbancOrd=000",
-      "budget": "77256000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2027년 생성형 AI 업무비서 서비스 운영 사업",
-      "org": "충청북도",
-      "demand_org": "",
-      "notice_no": "R26BK01924654",
-      "notice_date": "2026-12-24 17:46:08",
-      "deadline": "2026-12-28 12:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924654&bidPbancOrd=000",
-      "budget": "82000000"
-    },
     {
       "source": "나라장터",
       "category": "용역",
@@ -131,9 +56,9 @@
       "org": "중앙대학교 산학협력단",
       "demand_org": "",
       "notice_no": "R26BK01924839",
-      "notice_date": "2026-12-24 23:56:47",
+      "notice_date": "2026-12-25 01:58:47",
       "deadline": "2027-01-04 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=001",
       "budget": "30205000"
     },
     {
