@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:41:18",
+  "generated_at": "2026-12-27T02:03:44",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,38 +44,8 @@
       ]
     }
   ],
-  "count": 16,
+  "count": 14,
   "items": [
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
-      "org": "중앙대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01924839",
-      "notice_date": "2026-12-25 01:58:47",
-      "deadline": "2027-01-04 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=001",
-      "budget": "30205000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
-      "org": "중앙대학교 산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01924838",
-      "notice_date": "2026-12-25 02:14:00",
-      "deadline": "2027-01-05 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924838&bidPbancOrd=000",
-      "budget": "30205000"
-    },
     {
       "source": "기업마당",
       "category": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,제조AI특화,2026,AX,자율형공장,상생형,공정최적화,제조혁신,ICT,스마트공장,AI,중소기업기술정보진흥원,중소벤처기업부,제조업,중견기업,중소기업",
