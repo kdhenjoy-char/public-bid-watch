@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:29:26",
+  "generated_at": "2026-12-30T03:07:45",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,7 +44,7 @@
       ]
     }
   ],
-  "count": 23,
+  "count": 21,
   "items": [
     {
       "source": "나라장터",
@@ -94,48 +94,18 @@
     },
     {
       "source": "나라장터",
-      "category": "용역",
+      "category": "물품",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "한림대학교 글로컬대학 사업 관련 저널리즘 교육 특화 H-LLM 기반 기사 쓰기 실습 서비스 개발 업체 선정",
-      "org": "한림대학교",
+      "title": "인공지능(AI)소프트웨어외 2종",
+      "org": "조달청",
       "demand_org": "",
-      "notice_no": "R26BK01925525",
-      "notice_date": "2026-12-28 10:01:39",
-      "deadline": "2027-01-08 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925525&bidPbancOrd=000",
-      "budget": "40000000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "smart-factory"
-      ],
-      "title": "2027학년도 아산스마트팩토리마이스터고 수학여행 위탁용역 2단계 입찰 공고",
-      "org": "충청남도교육청 아산스마트팩토리마이스터고등학교",
-      "demand_org": "",
-      "notice_no": "R26BK01926077",
-      "notice_date": "2026-12-28 15:32:20",
-      "deadline": "2027-01-08 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926077&bidPbancOrd=000",
-      "budget": "66128000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "2026학년도 전북인공지능고등학교 야구부 동계 해외전지훈련 위탁 용역",
-      "org": "전북특별자치도교육청 전북인공지능고등학교",
-      "demand_org": "",
-      "notice_no": "R26BK01926453",
-      "notice_date": "2026-12-28 17:36:47",
-      "deadline": "2027-01-08 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926453&bidPbancOrd=000",
-      "budget": "137655000"
+      "notice_no": "R26BK01450117",
+      "notice_date": "2026-12-30 11:24:17",
+      "deadline": "2029-10-12 18:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01450117&bidPbancOrd=003",
+      "budget": ""
     },
     {
       "source": "나라장터",
@@ -154,33 +124,33 @@
     },
     {
       "source": "나라장터",
-      "category": "공사",
+      "category": "용역",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "전북인공지능고등학교 체육관 전면보수 건축공사",
-      "org": "전북특별자치도교육청 전북인공지능고등학교",
+      "title": "2027년 인공지능(AI) 투명페트병·캔 자동수거기 유지관리·운영 용역",
+      "org": "경상남도 창원시",
       "demand_org": "",
-      "notice_no": "R26BK01927416",
-      "notice_date": "2026-12-29 09:35:05",
-      "deadline": "2027-01-06 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927416&bidPbancOrd=000",
-      "budget": ""
+      "notice_no": "R26BK01929092",
+      "notice_date": "2026-12-29 17:50:33",
+      "deadline": "2026-12-30 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929092&bidPbancOrd=000",
+      "budget": "88428430"
     },
     {
       "source": "나라장터",
-      "category": "공사",
+      "category": "용역",
       "scenario_ids": [
         "gen-ai"
       ],
-      "title": "전북인공지능고등학교 체육관 전면보수 전기공사 수의계약 견적제출 안내공고",
-      "org": "전북특별자치도교육청 전북인공지능고등학교",
+      "title": "6차년도 AICOSS 인공지능 기초과정 실습중심 부트캠프 용역",
+      "org": "서울특별시 서울시립대학교 산학협력단",
       "demand_org": "",
-      "notice_no": "R26BK01927558",
-      "notice_date": "2026-12-29 09:56:20",
-      "deadline": "2027-01-06 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927558&bidPbancOrd=000",
-      "budget": ""
+      "notice_no": "R26BK01929654",
+      "notice_date": "2026-12-30 09:54:24",
+      "deadline": "2026-12-30 12:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929654&bidPbancOrd=000",
+      "budget": "53146000"
     },
     {
       "source": "기업마당",
