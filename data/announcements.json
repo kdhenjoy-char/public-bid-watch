@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:14:00",
+  "generated_at": "2027-01-01T03:22:23",
   "scenarios": [
     {
       "id": "smart-factory",
@@ -44,23 +44,8 @@
       ]
     }
   ],
-  "count": 22,
+  "count": 18,
   "items": [
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "인공지능(AI)소프트웨어외 2종",
-      "org": "조달청",
-      "demand_org": "",
-      "notice_no": "R26BK01450117",
-      "notice_date": "2026-12-30 11:24:17",
-      "deadline": "2029-10-12 18:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01450117&bidPbancOrd=003",
-      "budget": ""
-    },
     {
       "source": "나라장터",
       "category": "물품",
@@ -71,100 +56,56 @@
       "org": "대구교육대학교",
       "demand_org": "",
       "notice_no": "R26BK01928786",
-      "notice_date": "2026-12-30 14:19:47",
+      "notice_date": "2026-12-31 11:14:23",
       "deadline": "2027-01-06 14:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928786&bidPbancOrd=000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928786&bidPbancOrd=001",
       "budget": "78960000"
     },
     {
       "source": "나라장터",
       "category": "물품",
       "scenario_ids": [
+        "smart-factory",
         "gen-ai"
       ],
-      "title": "배화여자대학교 신기술융합학과(인공지능응용학과) 컴퓨터(모니터 포함) 37세트 구입(설치)",
-      "org": "배화여자대학교",
+      "title": "서울과학기술대학교 산학협력단 연구장비(LLM/VLM 기반 디지털트윈 모델 자동 생성·자기진화 및 가상데이터 생성용 전용 서버) 구매",
+      "org": "서울과학기술대학교 산학협력단",
       "demand_org": "",
-      "notice_no": "R26BK01930454",
-      "notice_date": "2026-12-30 14:57:32",
-      "deadline": "2027-01-11 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930454&bidPbancOrd=000",
-      "budget": "283679000"
+      "notice_no": "R26BK01926689",
+      "notice_date": "2026-12-31 13:25:43",
+      "deadline": "2027-01-11 14:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926689&bidPbancOrd=001",
+      "budget": "96800000"
     },
     {
       "source": "나라장터",
       "category": "물품",
       "scenario_ids": [
-        "gen-ai"
+        "marine-robot"
       ],
-      "title": "지역유산 AI 디지털 큐레이션 및 생성형 인공지능 연구용 고성능 GPU 서버 구매",
-      "org": "경북대학교 경북인문사회연구원",
+      "title": "차세대 쇄빙연구선 원격조정 무인잠수정 구매",
+      "org": "조달청 인천지방조달청",
       "demand_org": "",
-      "notice_no": "R26BK01927682",
-      "notice_date": "2026-12-30 15:54:21",
-      "deadline": "2027-01-07 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927682&bidPbancOrd=001",
-      "budget": "99990000"
-    },
-    {
-      "source": "나라장터",
-      "category": "물품",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "지역유산 AI 디지털 큐레이션 및 생성형 인공지능 연구용 고성능 GPU 서버 구매",
-      "org": "경북대학교 경북인문사회연구원",
-      "demand_org": "",
-      "notice_no": "R26BK01930518",
-      "notice_date": "2026-12-30 15:55:59",
+      "notice_no": "R26BK01931791",
+      "notice_date": "2026-12-31 14:33:14",
       "deadline": "2027-01-06 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930518&bidPbancOrd=000",
-      "budget": "99990000"
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931791&bidPbancOrd=000",
+      "budget": "2624231280"
     },
     {
       "source": "나라장터",
       "category": "용역",
       "scenario_ids": [
-        "gen-ai"
+        "smart-factory"
       ],
-      "title": "6차년도 AICOSS 인공지능 기초과정 실습중심 부트캠프 용역",
-      "org": "서울특별시 서울시립대학교 산학협력단",
+      "title": "2027년 디지털트윈 시스템 유지보수 용역(회계연도 개시 전)",
+      "org": "경상북도 경주시",
       "demand_org": "",
-      "notice_no": "R26BK01929654",
-      "notice_date": "2026-12-30 09:54:24",
-      "deadline": "2026-12-30 12:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929654&bidPbancOrd=000",
-      "budget": "53146000"
-    },
-    {
-      "source": "나라장터",
-      "category": "용역",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "수능 통합관리시스템 챗봇 서비스 클라우드 기반 인프라 임차 운영",
-      "org": "한국교육과정평가원",
-      "demand_org": "",
-      "notice_no": "R26BK01930568",
-      "notice_date": "2026-12-30 17:30:18",
-      "deadline": "2026-12-31 10:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930568&bidPbancOrd=000",
-      "budget": "88600000"
-    },
-    {
-      "source": "나라장터",
-      "category": "공사",
-      "scenario_ids": [
-        "gen-ai"
-      ],
-      "title": "대덕대학교 라이프창업학과 생성형 AI실습실 환경개선 공사 용역 공고",
-      "org": "대덕대학산학협력단",
-      "demand_org": "",
-      "notice_no": "R26BK01931625",
-      "notice_date": "2026-12-31 10:46:55",
-      "deadline": "2026-12-31 15:00:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931625&bidPbancOrd=000",
-      "budget": ""
+      "notice_no": "R26BK01931896",
+      "notice_date": "2026-12-31 13:39:23",
+      "deadline": "2027-01-07 10:00:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931896&bidPbancOrd=000",
+      "budget": "33000000"
     },
     {
       "source": "기업마당",
